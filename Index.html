@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Samay Super Diary — All-in-One Calendar, Diary, Panchang &amp; Planner</title>
+  <meta name="description" content="Samay Super Diary is a privacy-first Android productivity app combining Smart Calendar, Indian Panchang, Rich Notes & Diary, Reminders, Tasks, Clock Hub, Home-Screen Widgets, and optional Google Sync." />
+  <style>
+    :root {
+      --bg: #080f1c;
+      --surface: #0f1b2d;
+      --surface-2: #16243a;
+      --border: #233652;
+      --accent: #2dd4bf;
+      --accent-dark: #0f766e;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+      background: linear-gradient(180deg, #080f1c 0%, #0b1c2a 60%, #07272c 100%);
+      color: var(--text);
+      line-height: 1.65;
+      min-height: 100vh;
+    }
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(45, 212, 191, 0.14);
+      border: 1px solid rgba(45, 212, 191, 0.45);
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      margin-bottom: 18px;
+    }
+    header {
+      text-align: center;
+      padding: 36px 24px 40px;
+      background: rgba(15, 27, 45, 0.72);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      margin-bottom: 28px;
+    }
+    h1 {
+      font-size: clamp(2rem, 5vw, 2.85rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 12px;
+    }
+    .subtitle {
+      font-size: 1.08rem;
+      color: var(--muted);
+      max-width: 680px;
+      margin: 0 auto 24px;
+    }
+    .cta-row {
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      padding: 11px 22px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 15px;
+      transition: opacity 0.2s ease;
+    }
+    .btn:hover { opacity: 0.9; }
+    .btn-primary {
+      background: var(--accent);
+      color: #042f2e;
+    }
+    .btn-secondary {
+      background: var(--surface-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .section {
+      background: rgba(15, 27, 45, 0.8);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px;
+      margin-bottom: 22px;
+    }
+    h2 {
+      font-size: 1.35rem;
+      color: var(--accent);
+      margin-bottom: 14px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 14px;
+      margin-top: 10px;
+    }
+    .card {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+    }
+    .card h3 {
+      font-size: 1rem;
+      margin-bottom: 6px;
+      color: var(--text);
+    }
+    .card p {
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+    ul {
+      padding-left: 20px;
+      color: #cbd5e1;
+    }
+    li { margin-bottom: 8px; }
+    a { color: var(--accent); }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+      padding-top: 14px;
+    }
+    footer a { margin: 0 8px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="badge">ANDROID PRODUCTIVITY APP &bull; VERSION 1.3.0</div>
+      <h1>Samay Super Diary</h1>
+      <p class="subtitle">
+        Your all-in-one personal companion for Smart Calendar, Indian Panchang, Rich Notes &amp; Diary,
+        Reminders, Tasks, Clock Hub, and Home-Screen Widgets &mdash; built to be fast, ad-free, and privacy-first.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="./privacy_policy_samay_super_diary.html">Privacy Policy</a>
+        <a class="btn btn-secondary" href="mailto:rksubhashyadav@gmail.com">Contact Developer</a>
+      </div>
+    </header>
+
+    <section class="section">
+      <h2>Purpose of Samay Super Diary</h2>
+      <p>
+        <strong>Samay Super Diary</strong> (<code>com.samaysuperdiary.app</code>) helps individuals organize their daily schedules,
+        personal diary entries, tasks, reminders, alarms, and traditional Indian Panchang timings in a single clean, offline-first Android app.
+        All core features work immediately on the user&rsquo;s device without creating an account or logging in.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>Key Features</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Smart Calendar &amp; Panchang</h3>
+          <p>Monthly planner with global and regional calendars, Shaka Samvat dates, sunrise/sunset, moon phase, and 2026&ndash;2027 holidays.</p>
+        </div>
+        <div class="card">
+          <h3>Rich Notes &amp; Daily Diary</h3>
+          <p>2-row formatting toolbar with Bold, Italic, Underline, Highlighter, colors, checklists, drawing canvas, photos, and audio attachments.</p>
+        </div>
+        <div class="card">
+          <h3>Reminders &amp; Clock Hub</h3>
+          <p>Exact alarm reminders with custom tones, Mon&ndash;Sun repeat alarms, millisecond stopwatch with lap splits, and countdown timer.</p>
+        </div>
+        <div class="card">
+          <h3>Tasks &amp; Home-Screen Widgets</h3>
+          <p>Daily To-Do lists with live counters plus native Today Card (4&times;2) and Quick Bar (4&times;1) home-screen shortcuts.</p>
+        </div>
+        <div class="card">
+          <h3>11 Languages &amp; Dark UI</h3>
+          <p>Available in English, Hindi, Hinglish, Marathi, Gujarati, Bengali, Tamil, Telugu, Spanish, French, and Arabic (RTL supported).</p>
+        </div>
+        <div class="card">
+          <h3>Privacy &amp; Security First</h3>
+          <p>Local-first storage, zero ads, zero tracking SDKs, optional salted-hash PIN &amp; biometric lock, and unencrypted backup disabled.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>How Samay Super Diary Uses Google Data (Optional)</h2>
+      <p>Google Sign-In is completely optional. Users can enable it only from the Menu Drawer for the following features:</p>
+      <ul>
+        <li><strong>Google Drive App Data (<code>drive.appdata</code>):</strong> Stores optional private encrypted backups of the user&rsquo;s notes, tasks, and reminders inside their own hidden Google Drive app folder.</li>
+        <li><strong>Google Calendar (<code>calendar.readonly</code>):</strong> On user request, reads upcoming calendar events for the next 180 days so users can view them alongside their local planner and Panchang.</li>
+        <li><strong>Google Tasks (<code>tasks.readonly</code>):</strong> On user request, imports pending Google Tasks into the app&rsquo;s local To-Do list for unified daily planning.</li>
+      </ul>
+      <p>
+        Samay Super Diary&rsquo;s use and transfer of information received from Google APIs adheres to the
+        <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>,
+        including the Limited Use requirements. User data is never uploaded to developer servers, sold, or used for advertising.
+      </p>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 Samay Super Diary &bull; Developer: Rakesh Kumar Yadav</p>
+      <p>
+        <a href="./privacy_policy_samay_super_diary.html">Privacy Policy</a> &bull;
+        <a href="mailto:rksubhashyadav@gmail.com">rksubhashyadav@gmail.com</a>
+      </p>
+    </footer>
+  </div>
+</body>
+</html>
